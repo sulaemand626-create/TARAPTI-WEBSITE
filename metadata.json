@@ -1,0 +1,8 @@
+{
+  "name": "TARAPTI — Portal Administrasi UPTD PLUT KUMKM",
+  "description": "Portal administrasi internal layanan UMKM, koperasi, legalitas, kemitraan, pelatihan, kegiatan, dan pelaporan UPTD PLUT KUMKM Kabupaten Sukabumi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
